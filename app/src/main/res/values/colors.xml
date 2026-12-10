@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#080D19</color>
+    <color name="card_bg">#11192A</color>
+    <color name="input_bg">#0B1220</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="accent_cyan">#38BDF8</color>
+    <color name="status_connected">#34D399</color>
+    <color name="status_disconnected">#F87171</color>
+</resources>
